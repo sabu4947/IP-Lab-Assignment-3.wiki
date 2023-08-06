@@ -18,15 +18,21 @@ As per the screenshot given below, The Language my browser indicates is en-US
 
 As per screenshot given below, the answer is mentioned below
 
-
 ![http ip address](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/c438af2d-bf15-4da7-ad42-0fa80a01b532)
 
 8.Inspect the contents of the first HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE” line in the HTTP GET?
 
 No.
 
-
 ![http get](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/adf50131-1044-4f9a-9aef-933557466231)
+
+
+11.What is the HTTP status code and phrase returned from the server in response to this second HTTP GET? Did the server explicitly return the file’s contents? Explain.
+
+The status code and phrase returned from the server is HTTP/1.1 304 Not Modified.The server did not return the contents of the file because the browser simply retrieved the contents from its cache.
+
+
+![not modified](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/4074e009-339c-4833-bf7f-60f7d65e53b0)
 
 
 
