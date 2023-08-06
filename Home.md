@@ -34,6 +34,14 @@ The status code and phrase returned from the server is HTTP/1.1 304 Not Modified
 
 ![not modified](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/4074e009-339c-4833-bf7f-60f7d65e53b0)
 
+12.How many HTTP GET request messages did your browser send? Which packet number in the trace contains the GET message for the Bill or Rights?
+
+1 HTTP Get request sent by browser
+
+
+![http get ](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/cacc4671-2dc9-4d31-8e2f-8e845a2bc8b2)
+
+
 
 
 
