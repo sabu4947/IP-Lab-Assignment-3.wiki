@@ -20,6 +20,13 @@ As per screenshot given below, the answer is mentioned below
 
 ![http ip address](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/c438af2d-bf15-4da7-ad42-0fa80a01b532)
 
+4.What is the status code returned from the server to your browser?
+
+As per screenshot given below, status code is HTTP/1.1 200 OK (text/html)
+
+![status code](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/5ef2fa1c-4290-47cc-b5c8-553b4343020c)
+
+
 8.Inspect the contents of the first HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE” line in the HTTP GET?
 
 No.
