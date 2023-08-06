@@ -14,3 +14,12 @@ As per the screenshot given below, The Language my browser indicates is en-US
 ![http language](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/1693e53f-8d6e-4992-ba45-452fe2f0d25d)
 
 
+3.What is the IP address of your computer? Of the gaia.cs.umass.edu server?
+
+As per screenshot given below, the answer is mentioned below
+
+
+![http ip address](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/c438af2d-bf15-4da7-ad42-0fa80a01b532)
+
+
+
