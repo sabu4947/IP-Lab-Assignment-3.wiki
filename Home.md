@@ -21,5 +21,13 @@ As per screenshot given below, the answer is mentioned below
 
 ![http ip address](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/c438af2d-bf15-4da7-ad42-0fa80a01b532)
 
+8.Inspect the contents of the first HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE” line in the HTTP GET?
+
+No.
+
+
+![http get](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/adf50131-1044-4f9a-9aef-933557466231)
+
+
 
 
