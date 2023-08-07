@@ -43,6 +43,8 @@ As per screenshot: Content length: 128
 
 7.By inspecting the raw data in the packet content window, do you see any headers within the data that are not displayed in the packet-listing window? If so, name one.
 
+No.
+
 ![raw data](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/9c1d41e9-f241-4fa8-8b74-149e2cdf6bd3)
 
 
