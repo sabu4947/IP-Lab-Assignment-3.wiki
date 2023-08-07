@@ -103,6 +103,15 @@ Status Code : 304 & Not Modified
 ![status code2](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/53364b65-8282-4a8f-81be-a43d6c3fef9f)
 
 
+15.How many data-containing TCP segments were needed to carry the single HTTP response and the text of the Bill of Rights?
+
+TCP segments needed to carry single HTTP response-4
+
+
+![reassambled](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/ac2ad3da-0754-4fc3-b4a2-4434b7f7cc64)
+
+
+
 
 16.What is the server’s response (status code and phrase) in response to the initial HTTP GET message from your browser?
 
