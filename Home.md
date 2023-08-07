@@ -100,7 +100,7 @@ Packet number is 40 and 304 Not Modified
 
 14.What is the status code and phrase in the response?
 
-Status Code : 304 & Not Modified
+Status Code : 200, Phrase ->Ok
 
 
 ![status code2](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/53364b65-8282-4a8f-81be-a43d6c3fef9f)
