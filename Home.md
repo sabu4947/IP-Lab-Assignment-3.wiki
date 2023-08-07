@@ -28,7 +28,7 @@ As per screenshot given below, status code is HTTP/1.1 200 OK (text/html)
 
 5.When was the HTML file that you are retrieving last modified at the server?
 
-As per the screenshot, Last modified Date: Sun, 06 Aug 2023 10:23:52 
+As per the screenshot, Last modified Date: Sun, 06 Aug 2023 10:23:52 GMT
 
 
 ![last date modified](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/be93fe0b-c55b-4376-93a6-8eeb88bb72a2)
