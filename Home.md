@@ -65,6 +65,15 @@ The status code and phrase returned from the server is HTTP/1.1 304 Not Modified
 ![http get ](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/cacc4671-2dc9-4d31-8e2f-8e845a2bc8b2)
 
 
+16.What is the server’s response (status code and phrase) in response to the initial HTTP GET message from your browser?
+
+Solution: Status code ->401 and Phrase -> Unauthorized.
+
+
+![unauthorized](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/5ea8019d-4e8d-4fd3-8d8d-9a2b0e62f464)
+
+
+
 
 
 
