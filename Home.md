@@ -41,6 +41,9 @@ As per screenshot: Content length: 128
 
 ![content length](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/715992f5-8003-4eac-9a63-e0250ba9fcb8)
 
+7.By inspecting the raw data in the packet content window, do you see any headers within the data that are not displayed in the packet-listing window? If so, name one.
+
+![raw data](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/9c1d41e9-f241-4fa8-8b74-149e2cdf6bd3)
 
 
 8.Inspect the contents of the first HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE” line in the HTTP GET?
