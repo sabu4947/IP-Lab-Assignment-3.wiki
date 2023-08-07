@@ -65,6 +65,15 @@ The status code and phrase returned from the server is HTTP/1.1 304 Not Modified
 ![http get ](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/cacc4671-2dc9-4d31-8e2f-8e845a2bc8b2)
 
 
+13.Which packet number in the trace contains the status code and phrase associated with the response to the HTTP GET request?
+
+Packet number is 40 and 304 Not Modified
+
+
+![stat phrase](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/d186812d-9a9f-473a-89b3-8f0b79a6c565)
+
+
+
 14.What is the status code and phrase in the response?
 
 Status Code : 304 & Not Modified
