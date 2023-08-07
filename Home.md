@@ -72,6 +72,12 @@ Solution: Status code ->401 and Phrase -> Unauthorized.
 
 ![unauthorized](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/5ea8019d-4e8d-4fd3-8d8d-9a2b0e62f464)
 
+17.When your browser sends the HTTP GET message for the second time, what new field is included in the HTTP GET message?
+
+
+![authorization](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/60bfc188-9ca1-43e6-bb4e-9ae4512a8fb5)
+
+
 
 
 
