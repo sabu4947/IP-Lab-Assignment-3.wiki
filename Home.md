@@ -41,6 +41,15 @@ No.
 ![http get](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/adf50131-1044-4f9a-9aef-933557466231)
 
 
+10.Now inspect the contents of the second HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE:” line in the HTTP GET? What information follows the “IF-MODIFIED-SINCE:” header?
+
+Yes, the information is Mon,07 Aug 2023 05:59:01 GMT\r\n
+
+
+![if modified since](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/3e42d14f-e347-47ca-8713-3f58d63c9418)
+
+
+
 11.What is the HTTP status code and phrase returned from the server in response to this second HTTP GET? Did the server explicitly return the file’s contents? Explain.
 
 The status code and phrase returned from the server is HTTP/1.1 304 Not Modified.The server did not return the contents of the file because the browser simply retrieved the contents from its cache.
