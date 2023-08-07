@@ -53,6 +53,15 @@ No.
 ![http get](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/adf50131-1044-4f9a-9aef-933557466231)
 
 
+9.Inspect the contents of the server response. Did the server explicitly return the contents of the file? How can you tell?
+
+Yes, the content is displayed in Line based Text Data
+
+
+![contents](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/04157f53-a830-4e50-ad6e-c086b60cc0b6)
+
+
+
 10.Now inspect the contents of the second HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE:” line in the HTTP GET? What information follows the “IF-MODIFIED-SINCE:” header?
 
 Yes, the information is Mon,07 Aug 2023 05:59:01 GMT\r\n
