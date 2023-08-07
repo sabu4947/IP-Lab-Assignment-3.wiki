@@ -34,6 +34,15 @@ As per the screenshot, Last modified Date: Sun, 06 Aug 2023 10:23:52 GMT
 ![last date modified](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/be93fe0b-c55b-4376-93a6-8eeb88bb72a2)
 
 
+6.How many bytes of content are being returned to your browser?
+
+As per screenshot: Content length: 128
+
+
+![content length](https://github.com/sabu4947/IP-Lab-Assignment-3/assets/54542719/715992f5-8003-4eac-9a63-e0250ba9fcb8)
+
+
+
 8.Inspect the contents of the first HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE” line in the HTTP GET?
 
 No.
